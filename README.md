@@ -22,16 +22,16 @@
 
 ## Contributions
 
-- **GeoLlama**: Introduced **GeoLlama**, the large Vision-Language Model (VLM) for multi-spectral remote-sensing imagery.
+- **GeoLlama**: Introduce **GeoLlama**, the large Vision-Language Model (VLM) for multi-spectral remote-sensing imagery.
   - Propose a novel **Grounded Spectral-aware Connector (GSC)** module that integrates visible and non-visible spectral bands.
   - Inject spectral knowledge into all cross-attention layers of the language model, enabling the full exploitation of spectral cues and expert knowledge across diverse remote sensing tasks.
 
-- **GeoLlamaInstData**: Constructed **GeoLlamaInstData**, the large-scale instruction-following dataset for multi-spectral imagery.
+- **GeoLlamaInstData**: Construct **GeoLlamaInstData**, the large-scale instruction-following dataset for multi-spectral imagery.
   - Pair spectral images with rich, object-centric, and deep analysis conversations.
   - Provide rigorous training and benchmarking for VLMs in remote-sensing applications.
 
-- **Experimental Results**: Demonstrated that **GeoLlama**, by effectively leveraging spectral information, outperforms both general-purpose VLMs and specialized remote sensing VLMs.
-  - Achieved superior performance in multi-label classification, image description, and visual question answering tasks.
+- **Experimental Results**: Demonstrate that **GeoLlama**, by effectively leveraging spectral information, outperforms both general-purpose VLMs and specialized remote sensing VLMs.
+  - Achieve superior performance in multi-label classification, image description, and visual question answering tasks.
 
 
 ## 📋 Table of Contents
